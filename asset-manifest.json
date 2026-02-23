@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/podge-academy/static/css/main.e6c13ad2.css",
+    "main.js": "/podge-academy/static/js/main.738d83a9.js",
+    "static/js/453.98e51cff.chunk.js": "/podge-academy/static/js/453.98e51cff.chunk.js",
+    "index.html": "/podge-academy/index.html",
+    "main.e6c13ad2.css.map": "/podge-academy/static/css/main.e6c13ad2.css.map",
+    "main.738d83a9.js.map": "/podge-academy/static/js/main.738d83a9.js.map",
+    "453.98e51cff.chunk.js.map": "/podge-academy/static/js/453.98e51cff.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.738d83a9.js"
+  ]
+}
